@@ -1,13 +1,16 @@
 # Hydra-question-service
 This service is responsible for managing screening questions. A question focuses on a particular topic within a bucket. For example, a question under OOP can be "What is inheritance?". The Question bean is as follows:
 
-* QuestionScore
-  * Integer questionScoreId
-  * Question question
-  * Screening screening
-  * Double score
-  * String commentary
-  * Date beginTime
+* SimpleQuestion
+  * Integer questionId
+  * Integer bucketId
+  * Boolean isActive
+  * String questionText
+  * String sampleAnswer1
+  * String sampleAnswer2
+  * String sampleAnswer3
+  * String sampleAnswer4
+  * String sampleAnswer5
 
 ## Issues
 * Swagger has been removed to allow tests to pass since Swagger is interfering with loading ApplicationContext. Suggested solution is to mock the desired Swagger beans using Mockito or a similar mocking framework.
